@@ -1,4 +1,4 @@
-﻿Title,URL,Subcategory
+Title,URL,Subcategory
 (189) The magic of Python - Quora,https://www.quora.com/q/themagicofpython?__ni__=0&__nsrc__=4&__snid3__=11257821174&__tiids__=11039349,Articles about Software Engineering
 "4 способа создать файл в терминале Linux | ИТ Блог. Администрирование серверов на основе Linux (Ubuntu, Debian, CentOS, openSUSE)",https://andreyex.ru/linux/komandy-linux-i-komandy-shell/4-sposoba-sozdat-fajl-v-terminale-linux/amp/,Articles about Software Engineering
 5 Different Ways to Load Data in Python,https://www.kdnuggets.com/2020/08/5-different-ways-load-data-python.html,Articles about Software Engineering
@@ -592,7 +592,7 @@ Yii PHP Framework,https://www.yiiframework.com/,Developer's Tools
 Описания паттернов проектирования. Паттерны проектирования. Шаблоны проектирования на Design pattern ru,http://design-pattern.ru/patterns/,Developer's Tools
 Перші кроки в NLP: розглядаємо Python-бібліотеку TensorFlow та нейронні мережі в реальному завданні | DOU,https://dou.ua/lenta/articles/first-steps-in-nlp-tensorflow/?from=comment-digest_post&utm_source=transactional&utm_medium=email&utm_campaign=digest-comments,Developer's Tools
 "Почему CSS Grid лучше, чем фреймворк Bootstrap?",https://proglib.io/p/css-grid-vs-bootstrap/,Developer's Tools
-Почему Python хорош для Data Science и разработки при��ожений,https://tproger.ru/articles/python-for-software-development-and-data-science/,Developer's Tools
+Почему Python хорош для Data Science и разработки приложений,https://tproger.ru/articles/python-for-software-development-and-data-science/,Developer's Tools
 Предсказываем будущее с помощью библиотеки Facebook Prophet / Блог компании Open Data Science / Хабр,https://habr.com/ru/company/ods/blog/323730/,Developer's Tools
 Примеры использования Python-библиотеки NumPy | Записки программиста,https://eax.me/python-numpy/,Developer's Tools
 Скринкаст по Git,https://learn.javascript.ru/screencast/git,Developer's Tools
@@ -764,7 +764,7 @@ Introduction to Operating Systems,https://www.udacity.com/course/introduction-to
 Introduction to Python Programming | Udacity,https://www.udacity.com/course/introduction-to-python--ud1110,MOOC and courses
 Introduction To Python Programming | Udemy,https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/7717096#overview,MOOC and courses
 Introduction to Scripting in Python | Coursera,https://www.coursera.org/specializations/introduction-scripting-in-python,MOOC and courses
-"IT Курсы программировани�� онлайн - обучение программированию, видео уроки | ITVDN",https://itvdn.com/ru,MOOC and courses
+"IT Курсы программирования онлайн - обучение программированию, видео уроки | ITVDN",https://itvdn.com/ru,MOOC and courses
 JavaScript ES6 Intro - Scrimba Tutorial,https://scrimba.com/p/p7v3gCd/cvk2Jfd,MOOC and courses
 Kaggle Mercedes и кросс-валидация / Блог компании Open Data Science / Хабр,https://habr.com/ru/company/ods/blog/336168/,MOOC and courses
 Katacoda - Interactive Learning Platform for Software Engineers,https://www.katacoda.com/#,MOOC and courses
@@ -1085,7 +1085,7 @@ www.ПЕРВЫЕ ШАГИ.ru :: Шаг 38 - PL/SQL - вводный курс,htt
 "ZetCode, tutorials for programmers",http://zetcode.com/,Textbooks
 Вычислительная Фотография :: Будущее фотографии — это код :: Блог Вастрик.ру,https://vas3k.ru/blog/computational_photography/,Textbooks
 Добавляем параллельные вычисления в Pandas / Хабр,https://habr.com/ru/post/498904/,Textbooks
-Инструменты Python: лучшая ш��аргалка для начинающих,https://proglib.io/p/py-tools/,Textbooks
+Инструменты Python: лучшая шпаргалка для начинающих,https://proglib.io/p/py-tools/,Textbooks
 Нескучный туториал по NumPy / Хабр,https://habr.com/ru/post/469355/,Textbooks
 Оглавление — Problem Solving with Algorithms and Data Structures,http://aliev.me/runestone/index.html,Textbooks
 Основы языка программирования Python за 10 минут / Хабр,https://habr.com/ru/post/31180/,Textbooks

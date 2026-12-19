@@ -2,9 +2,9 @@
 
 from __future__ import annotations
 
-from pathlib import Path
 import re
-from typing import Sequence
+from collections.abc import Sequence
+from pathlib import Path
 
 import pandas as pd
 
@@ -38,7 +38,7 @@ def clean_with_regex(texts: Sequence[str]) -> list[str | float]:
                 clean_two_http_links,
             )
             cleaned_text_list.append(clean_http_and_pagenumbers)
-        except Exception:
+        except Exception:  # noqa: BLE001
             cleaned_text_list.append(float("nan"))
     return cleaned_text_list
 
@@ -57,7 +57,7 @@ def parse_pdf_files(pdf_paths: Sequence[str | Path]) -> tuple[list[str], list[in
                 page_counts.append(0)
             content = str(parsed.get("content", ""))
             texts.append(cleaning_raw_text(content))
-        except Exception:
+        except Exception:  # noqa: BLE001
             print(f"Something is wrong with reading PDF file #{i}")
     return texts, page_counts
 
@@ -82,17 +82,19 @@ def parse_article_urls(urls: Sequence[str]) -> tuple[list[str], list[list[object
             article.parse()
             article.nlp()
             print(index, article.url, article.title)
-            articles_info.append([
-                article.authors,
-                article.title,
-                article.source_url,
-                article.url,
-                article.keywords,
-                article.movies,
-                article.publish_date,
-            ])
+            articles_info.append(
+                [
+                    article.authors,
+                    article.title,
+                    article.source_url,
+                    article.url,
+                    article.keywords,
+                    article.movies,
+                    article.publish_date,
+                ]
+            )
             url_texts.append(cleaning_raw_text(str(article.text)))
-        except Exception:
+        except Exception:  # noqa: BLE001
             print("***FAILED TO DOWNLOAD***", article_url)
     return url_texts, articles_info
 
@@ -119,7 +121,9 @@ def main(
 ) -> Path:
     """Parse all PDFs in ``directory`` (and optional ``urls``) and write a CSV."""
     root = Path(directory)
-    pdf_files = sorted(p for p in root.iterdir() if p.is_file() and p.suffix.lower() == ".pdf")
+    pdf_files = sorted(
+        p for p in root.iterdir() if p.is_file() and p.suffix.lower() == ".pdf"
+    )
     df = build_corpus_dataframe(pdf_paths=pdf_files, urls=urls)
     return create_csv(df, "data", output_dir=output_dir)
 
